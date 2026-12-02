@@ -1,0 +1,5 @@
+Cặp,Chỉ A đúng,Chỉ B đúng,p (McNemar exact)
+CNN vs LSTM,5,11,0.210113525390625
+CNN vs Transformer,5,6,1.0
+LSTM vs Transformer,15,10,0.42435622215270996
+CNN vs MLP,11,10,1.0
